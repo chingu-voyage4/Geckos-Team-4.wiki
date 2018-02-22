@@ -36,5 +36,12 @@ class Person extends React.Component{
 }
 </pre>
 
-### names
-We make use of 
+#### Code indentation
+Indent inner blocks of code by 4 spaces.
+<pre>
+function calculateInterest(principal, rate, time){
+    return (principal * rate * time) / 100
+}
+</pre>
+
+#### 
