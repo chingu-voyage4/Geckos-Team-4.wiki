@@ -5,7 +5,21 @@ To make our code base consistent, we have chosen to make use of coding conventio
 * Good communication between team members. We appreciate speaking out and asking for help when in need.
 * We follow these coding guidelines outlined below
 
-### Identifier names (Classes, Variables and Functions)
+### HTML
+
+* No JS is allowed in HTML. All JavaScript code must be in JavaScript file.
+* No inline CSS is allowed. All CSS code must be in a CSS file.
+* class and id names should be short, simple and lowercased e.g id = 'button-primary'.
+* Large sections of code must be preceded by a one-line comment e.g <!-- Section name, built by Contributor -->
+* Small sections of code within large sections should be separated by a one-line comment e.g <!-- short name --> 
+
+### CSS
+
+* Id selectors are only used for JS. Never use an id selector for CSS styles
+* Class selectors are used for CSS styles
+
+### JavaScript
+#### Identifier names (Classes, Variables and Functions)
 We make use of camelCase for our variable and function names. Class names should in mixed case with the first letter of each internal word capitalized.
 
 Use nouns for class names while functions should be verbs. Variable names should be short yet meaningful.
