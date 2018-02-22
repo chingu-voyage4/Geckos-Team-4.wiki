@@ -5,7 +5,9 @@
 Each sprint will last for <em>one week</em> each, lasting from Monday to Sunday. At the start of each sprint, the PM will define the goal of the sprint and identifies which stories need to be completed to achieve it. The Project Team selects stories from this pool, reviews them, and commits as a team to their completion. The team will also plan on how to work together and achieve the goal of the sprint. During the course of a sprint, the Project Team reports progress and roadblocks daily. At the end of each sprint, code review is conducted and a working product is merged into project's master branch. The <em>Sprint Retrospective</em> is conducted by and for the Project Team to promote continuous improvement.
 
 <pre>
-Each sprint consists of a set of milestones and events designed to provide feedback to your team, collect information to help the Chingu Organization improve the Voyage experience, and provide a transition between sprints.
+Each sprint consists of a set of milestones and events designed to provide feedback to your team, collect
+information to help the Chingu Organization improve the Voyage experience, and provide a transition between 
+sprints.
 </pre>
 
 ### Sprint Milestones
