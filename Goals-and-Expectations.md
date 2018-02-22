@@ -1,10 +1,8 @@
-<pre>
 Our expectation is that every member of the team will try his/her best to bring this project to completion. We aim to collaborate and learn from each other in the process. We'll submit daily standup in our slack channel answering these three questions
 
 * What did I do yesterday to help the team meet its goals.
 * What will I do today to help the team meet its goals.
 * What obstacle(s) will prevent me or the team from meeting its goals.
-</pre>
 
 ## Vision
 
