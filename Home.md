@@ -1,3 +1,26 @@
+# Chingu Voyage 4 - Geckos Team 4
+
+## Team Members 
+
+| Name           | Role                        |
+|----------------|-----------------------------|
+| Akinwale Habib | Project Manager / Developer |
+| Mohamed Khaled| Team member / Developer     |
+| Haidar Dargaye| Team member / Developer     |
+| Jubril   Edu         | Team member / Developer     |
+
+
+## Pages
+<pre>
+[Coding Guidelines](./Code-Guidelines "Coding style guide")
+[Git Workflow](https://github.com/chingu-voyage4/Geckos-Team-4/wiki/Git-Workflow "Git workflow")
+[Goals and Expectations](https://github.com/chingu-voyage4/Geckos-Team-4/wiki/Goals-and-Expectations "Goals and expectations")
+[Project Roadmap](https://github.com/chingu-voyage4/Geckos-Team-4/wiki/Project-Roadmap "Project roadmap")
+</pre>
+
+
+
+
 # Team Charter
 
 ## Mission 
