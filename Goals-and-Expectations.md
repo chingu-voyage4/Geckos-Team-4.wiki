@@ -2,7 +2,7 @@
 
 ## Vision
 
-Collaborate, learn from each other and Build to Learn. We aim to create a chrome extension that is useful to the end user.
+Collaborate, learn from each other and build to learn. We aim to create a chrome extension that is useful to the end user.
 
 ## Mission 
 
