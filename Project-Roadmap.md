@@ -11,7 +11,6 @@ sprints.
 </pre>
 
 ### Sprint Milestones
-* Sprint planning 
 
 ### Sprint I - __Design__ (02/26/2018 - 03/04/2018)
 <pre>
