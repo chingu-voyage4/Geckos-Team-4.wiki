@@ -19,6 +19,12 @@ To make our code base consistent, we have chosen to make use of coding conventio
 * Class selectors are used for CSS styles
 
 ### JavaScript
+> Coding conventions are not used by computers. 
+> Most rules have little impact on the execution of programs.
+> Indentation and extra spaces are not significant in small scripts.
+> -- <cite>Benjamin Franklin</cite>
+
+For code in development, readability should be preferred. Larger production scripts should be minified. 
 #### Identifier names (Classes, Variables and Functions)
 We make use of camelCase for our variable and function names. Class names should in mixed case with the first letter of each internal word capitalized.
 
