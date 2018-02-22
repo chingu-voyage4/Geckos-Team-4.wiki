@@ -20,12 +20,17 @@ To make our code base consistent, we have chosen to make use of coding conventio
 
 ### JavaScript
 > Coding conventions are not used by computers. 
+
 > Most rules have little impact on the execution of programs.
+
 > Indentation and extra spaces are not significant in small scripts.
+
+> For code in development, readability should be preferred. Larger production scripts should be minified. 
 
 -- <cite>w3schools</cite>
 
-For code in development, readability should be preferred. Larger production scripts should be minified. 
+We advocate Don't Repeat Yourself (DRY) code as much as possible. Aim for modularity.
+
 #### Identifier names (Classes, Variables and Functions)
 We make use of camelCase for our variable and function names. Class names should in mixed case with the first letter of each internal word capitalized.
 
@@ -51,4 +56,18 @@ function calculateInterest(principal, rate, time){
 }
 </pre>
 
-#### 
+#### Commenting
+Methods should be commented with a brief description using the JSDoc style comments
+
+<pre>
+/**
+ * Return the sum of a & b
+ * @param a - some number value
+ * @param b - some number value
+ */
+public addAAndB = ( a: number, b: number ) => {
+
+    return a + b;
+
+}
+</pre>
