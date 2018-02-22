@@ -11,12 +11,12 @@
 
 
 ## Pages
-<pre>
+
 [Coding Guidelines](./Code-Guidelines "Coding style guide")
 [Git Workflow](https://github.com/chingu-voyage4/Geckos-Team-4/wiki/Git-Workflow "Git workflow")
 [Goals and Expectations](https://github.com/chingu-voyage4/Geckos-Team-4/wiki/Goals-and-Expectations "Goals and expectations")
 [Project Roadmap](https://github.com/chingu-voyage4/Geckos-Team-4/wiki/Project-Roadmap "Project roadmap")
-</pre>
+
 
 
 
