@@ -74,5 +74,5 @@ public addAAndB = ( a: number, b: number ) => {
 
 #### Git
 * Commit messages for git should be meaningful and explain the changes that have been made
-* Each member should work in their own separate branches and notify all members when a push is made to development so that everyone else can pull the latest changes
+* Each member should work in their own separate forked version of the project with a separate branch and raise a Pull Request when its time to contribute the changes
 * Any git merge conflicts and questions regarding the master branch should be discussed with the team before any big changes are made.
